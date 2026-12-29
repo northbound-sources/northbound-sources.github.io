@@ -4,28 +4,28 @@
    "id": "hGWB8zA06nU",
    "title": "US F-35s Just Bombed Cuba— Now Russia Has the Same Excuse for NATO",
    "date": "2026-12-28",
-   "views": 8473,
+   "views": 8489,
    "len": "10:42"
   },
   {
    "id": "8IAI410nGGo",
    "title": "Russian Missiles Crossed Belarus — Lukashenko Puts Troops on Every Border",
    "date": "2026-12-27",
-   "views": 15638,
+   "views": 15653,
    "len": "11:15"
   },
   {
    "id": "xACl8QsyvB8",
    "title": "Finland Fires Blind At Russian Missile — 4 Minutes From Its Ammo Depot",
    "date": "2026-12-26",
-   "views": 12297,
+   "views": 12273,
    "len": "10:15"
   },
   {
    "id": "eyTY5Jz6vEs",
    "title": "Ukraine Hits All 5 Ways Into Crimea — Russia Rips Up Its Own Railway",
    "date": "2026-12-25",
-   "views": 91201,
+   "views": 91209,
    "len": "11:17"
   },
   {
@@ -46,7 +46,7 @@
    "id": "Drr9KJNurmA",
    "title": "Ukraine’s First Ballistic Missile Strikes Russia, Crimea Backup Bridge Hit — US Warns Europe.",
    "date": "2026-12-22",
-   "views": 5829,
+   "views": 5828,
    "len": "10:26"
   },
   {
@@ -81,7 +81,7 @@
    "id": "OmebcFIQniI",
    "title": "Serbia's TNT Factory Blew Up — Now Europe Has Just One Left",
    "date": "2026-12-16",
-   "views": 378,
+   "views": 379,
    "len": "11:43"
   },
   {
@@ -241,14 +241,19 @@
  ],
  "sources": {
   "hGWB8zA06nU": "ep38",
+  "8IAI410nGGo": "ep37",
   "xACl8QsyvB8": "ep36",
-  "eyTY5Jz6vEs": "ep35",
-  "8IAI410nGGo": "ep37"
+  "eyTY5Jz6vEs": "ep35"
  },
  "match": {
   "Ways Into Crimea": "ep35",
   "Finland Fires Blind": "ep36",
   "Missiles Crossed Belarus": "ep37",
-  "Bombed Cuba": "ep38"
+  "We Take The Baltics": "ep38",
+  "Hit Havana": "ep38",
+  "Bombed Cuba": "ep38",
+  "Putin Apologized": "ep39",
+  "Putin Admits": "ep39",
+  "28 Minutes": "ep39"
  }
 }
