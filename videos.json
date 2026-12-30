@@ -11,14 +11,14 @@
    "id": "hGWB8zA06nU",
    "title": "US F-35s Just Bombed Cuba— Now Russia Has the Same Excuse for NATO",
    "date": "2026-12-28",
-   "views": 15086,
+   "views": 15123,
    "len": "10:42"
   },
   {
    "id": "8IAI410nGGo",
    "title": "Russian Missiles Crossed Belarus — Lukashenko Puts Troops on Every Border",
    "date": "2026-12-27",
-   "views": 18596,
+   "views": 18552,
    "len": "11:15"
   },
   {
@@ -32,14 +32,14 @@
    "id": "eyTY5Jz6vEs",
    "title": "Ukraine Hits All 5 Ways Into Crimea — Russia Rips Up Its Own Railway",
    "date": "2026-12-25",
-   "views": 94210,
+   "views": 94348,
    "len": "11:17"
   },
   {
    "id": "oLazANcPrp0",
    "title": "Poland Exits Mine Ban Treaty to Set a Deadly Trap for Russian Tanks",
    "date": "2026-12-24",
-   "views": 13407,
+   "views": 13408,
    "len": "11:25"
   },
   {
@@ -244,6 +244,13 @@
    "title": "7 Ukrainian Drones Sank A Russian Warship In Africa — Now NATO Has Made Its Decision",
    "len": "10:18",
    "views": 4600
+  },
+  {
+   "id": "YukRhJ5HF6Y",
+   "date": "",
+   "title": "Ukraine Hits Crimea's Back Door Twice In 8 Days — Russia Halts Its Own Trains",
+   "len": "11:04",
+   "views": 0
   }
  ],
  "sources": {
@@ -251,7 +258,8 @@
   "hGWB8zA06nU": "ep38",
   "8IAI410nGGo": "ep37",
   "xACl8QsyvB8": "ep36",
-  "eyTY5Jz6vEs": "ep35"
+  "eyTY5Jz6vEs": "ep35",
+  "YukRhJ5HF6Y": "ep40"
  },
  "match": {
   "Ways Into Crimea": "ep35",
